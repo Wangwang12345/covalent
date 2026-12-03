@@ -1,0 +1,24 @@
+{
+  "name": "Pallet",
+  "domain": "commerce",
+  "domainLabel": "电商零售",
+  "topic": "宠物",
+  "style": "light",
+  "accent": "pink",
+  "headline": "把宠物讲清楚，比打折更有用",
+  "sub": "不堆促销弹窗。Pallet 把参数、场景和真实评价摆出来，让价格自己站得住。",
+  "sectionOrder": [
+    "nav",
+    "hero",
+    "stats",
+    "features",
+    "steps",
+    "quotes",
+    "pricing",
+    "faq",
+    "cta",
+    "footer"
+  ],
+  "generatedBy": "covalent/1.0",
+  "generatedAt": null
+}

@@ -1,0 +1,16 @@
+{
+  "name": "tutorly",
+  "version": "1.0.0",
+  "private": true,
+  "description": "砍掉用不上的章节，只留下真正会被用到的那 20%。",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo \"static site — nothing to build\""
+  },
+  "keywords": [
+    "瑜伽",
+    "课程",
+    "老师",
+    "学员"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "orbitly",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Orbitly 用越少，越说明它做对了——团队该被自动化吃掉的部分，我们全吃掉。",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo \"static site — nothing to build\""
+  },
+  "keywords": [
+    "团队",
+    "自动化",
+    "ai",
+    "saas",
+    "落地页"
+  ]
+}

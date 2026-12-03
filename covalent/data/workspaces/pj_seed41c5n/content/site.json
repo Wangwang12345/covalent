@@ -1,0 +1,24 @@
+{
+  "name": "Orbitly",
+  "domain": "saas",
+  "domainLabel": "SaaS 工具",
+  "topic": "团队",
+  "style": "bold",
+  "accent": "cyan",
+  "headline": "你的团队，值得一个不添乱的系统",
+  "sub": "Orbitly 用越少，越说明它做对了——团队该被自动化吃掉的部分，我们全吃掉。",
+  "sectionOrder": [
+    "nav",
+    "hero",
+    "stats",
+    "features",
+    "steps",
+    "quotes",
+    "pricing",
+    "faq",
+    "cta",
+    "footer"
+  ],
+  "generatedBy": "covalent/1.0",
+  "generatedAt": null
+}

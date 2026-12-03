@@ -1,0 +1,8 @@
+[
+  "project=pj_mx7op9y779044b brand=Kindred headline=从第一眼到付款，只隔三次点击",
+  "tweak1 status=200 applied=[\"主色 → cyan\",\"主标题 → 从第一眼到付款\"]",
+  "tweak1 headline=从第一眼到付款",
+  "tweak2 status=422 error=我没能从这句话里识别出可执行的修改。试试：「换成青色」「改成浅色」「标题改成 XXX」「品牌名改成 XXX」",
+  "tweak3 status=200 applied=[] credits=235",
+  "disk h1=从第一眼到付款"
+]

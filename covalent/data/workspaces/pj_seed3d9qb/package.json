@@ -1,0 +1,14 @@
+{
+  "name": "pallet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "不堆促销弹窗。Pallet 把参数、场景和真实评价摆出来，让价格自己站得住。",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo \"static site — nothing to build\""
+  },
+  "keywords": [
+    "宠物",
+    "电商"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "frame",
+  "version": "1.0.0",
+  "private": true,
+  "description": "从策略到成片，Frame 用一套完整的视觉语言讲完一个品牌。",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo \"static site — nothing to build\""
+  },
+  "keywords": [
+    "设计",
+    "作品集"
+  ]
+}

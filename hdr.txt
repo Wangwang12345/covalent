@@ -1,0 +1,15 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 302 Found
+Date: Thu, 03 Dec 2026 15:17:24 GMT
+Transfer-Encoding: chunked
+Connection: keep-alive
+Location: /s/frame/
+Server: openresty
+Set-Cookie: __wb_rsc=f4f78920a65e7369a0de2d838956e92c; Path=/; Max-Age=2592000; HttpOnly; Secure; SameSite=None
+Vary: Accept-Encoding
+X-Ags-Request-Id: bcc0107a-52fc-42ff-b589-2a0c4722d92e
+X-Cube-Request-Id: bcc0107a-52fc-42ff-b589-2a0c4722d92e
+X-Cube-Retcode: 330302
+X-Request-Id: 1b75b5e9-25f3-49b8-94c7-a8286ff725e1
+

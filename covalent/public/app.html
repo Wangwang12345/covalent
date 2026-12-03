@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工作台 · Covalent</title>
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/css/main.css">
+<link rel="stylesheet" href="/css/studio.css">
+<script>
+/* 同首页：把分享凭证补到静态资源地址上，避免没 Cookie 时整页白板 */
+(function () {
+  var m = location.search.match(/[?&]sharecode=([^&]+)/);
+  if (!m) return;
+  var q = '?sharecode=' + m[1];
+  try { sessionStorage.setItem('cv_sc', m[1]); } catch (e) {}
+  document.write('<link rel="stylesheet" href="/css/main.css' + q + '">');
+  document.write('<link rel="stylesheet" href="/css/studio.css' + q + '">');
+})();
+</script>
+</head>
+<body>
+<div class="studio">
+  <aside class="st-side" id="side">
+    <div class="shead">
+      <a class="brand" href="/" style="font-size:14.5px"><span class="mark"><i></i></span>Covalent</a>
+      <button class="btn btn-ghost btn-sm" id="closeSide" style="margin-left:auto;display:none;padding:3px 8px">✕</button>
+    </div>
+    <div class="snew">
+      <button class="btn btn-primary btn-block" id="newBtn" style="padding:8px;font-size:13px">＋ 新建构建</button>
+    </div>
+    <div class="slist" id="slist"></div>
+    <div class="sfoot">
+      <div class="credits" style="margin-bottom:6px">
+        <span style="font-size:11px">积分</span>
+        <div class="bar"><i id="cbar" style="width:100%"></i></div>
+        <b id="cnum">—</b>
+      </div>
+      <div id="cmeta">每次构建 40 · 改稿 5</div>
+    </div>
+  </aside>
+
+  <div class="st-main">
+    <div class="st-top" id="top"></div>
+    <div id="work" style="flex:1;min-height:0;display:flex;overflow:hidden"></div>
+  </div>
+</div>
+
+<div id="toasts"></div>
+<button class="btn btn-ghost btn-sm" id="menuBtn" style="position:fixed;top:9px;left:10px;z-index:90;display:none;background:rgba(20,20,30,.92);padding:3px 9px">☰</button>
+<script>
+(function () {
+  var m = location.search.match(/[?&]sharecode=([^&]+)/);
+  var q = m ? '?sharecode=' + m[1] : '';
+  document.write('<script src="/js/app.js' + q + '"><\/script>');
+})();
+</script>
+</body>
+</html>

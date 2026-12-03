@@ -1,0 +1,11 @@
+[
+  "home status=200",
+  "home title=Covalent — 一个会写代码的 AI 工程师",
+  "home body len=2425",
+  "home h1=他要的不是需求文档，是一个能跑的目录",
+  "cta=true",
+  "after click url=https://covalent-studio.app.workbuddy.host/app",
+  "app body len=348",
+  "api={\"/api/me\":200,\"/api/stats\":200,\"/api/projects\":200}",
+  "fails=[]"
+]

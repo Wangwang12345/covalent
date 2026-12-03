@@ -1,0 +1,7 @@
+[
+  "app DOM={\"css\":[\"/css/main.css\",\"/css/studio.css\",\"/css/main.css?sharecode=ABC123\",\"/css/studio.css?sharecode=ABC123\"],\"js\":[\"/js/app.js?sharecode=ABC123\"],\"items\":9,\"hasSide\":true,\"composer\":true}",
+  "app bad=[]",
+  "home DOM={\"css\":[\"/css/main.css\",\"/css/main.css?sharecode=ABC123\"],\"js\":[\"/js/land.js?sharecode=ABC123\"],\"navHref\":\"/app?sharecode=ABC123\",\"h1\":\"他要的不是需求文档，\\n是一个能跑的目录\"}",
+  "plain app={\"js\":[\"/js/app.js\"],\"composer\":true} bad=[]",
+  "home bad=[]"
+]

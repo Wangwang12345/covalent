@@ -1,0 +1,19 @@
+{
+  "log": [
+    "empty state ok, composer=true",
+    "building: steps=4 termlines=5",
+    "mid: steps=9 writes=2",
+    "done: steps=18 termlines=23",
+    "term has mkdir=true has pwd=true",
+    "preview frame=true h1=-",
+    "files=assets/main.js,assets/styles.css,content/site.json,index.html,package.json,README.md",
+    "css lines=231",
+    "bubbles=[\"换成青色，标题再短一点\",\"改好了：主色 → cyan；主标题 → 从第一眼到付款。改了 3 个文件，右侧预览已重新加载。\"]",
+    "term after tweak has grep=true",
+    "disk css accent:   --ac:#0e9fb4; --ac2:#22d3ee; --glow:34,211,238;",
+    "published=true",
+    "session2 lines=3",
+    "errors=none"
+  ],
+  "errs": []
+}

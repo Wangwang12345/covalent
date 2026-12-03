@@ -1,0 +1,9 @@
+[
+  "cookieless /app -> {\"bg\":\"rgb(7, 7, 11)\",\"items\":6,\"composer\":true,\"fonts\":\"-apple-system, BlinkMacSystemF\"}",
+  "after submit url=/app?sharecode=LVWRXK7A3R#/p/pj_mx7pbyxmf16af1",
+  "steps=4",
+  "steps later=15",
+  "term=会话开始 · Nimbus / SaaS 工具先看一下当前目录里有什么，再决定是复用还是从空开始。pwd && ls/workspace工作区是空的。我把目录骨架建出来：assets 放静态资源，content 放文案。mkdir -p a",
+  "cookieless home -> {\"bg\":\"rgb(7, 7, 11)\",\"h1\":\"他要的不是需求文档， 是一个能跑的目录\",\"cards\":6}",
+  "bad=[]"
+]
