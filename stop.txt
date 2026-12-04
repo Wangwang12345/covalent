@@ -1,2 +1,0 @@
-﻿pid=14668
-stopped

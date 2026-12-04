@@ -1,6 +1,0 @@
-﻿live app.js has cv_sc: True
-live app.js has fixLinks: True
-local app.js has cv_sc: True len=25463
-live js len=25463
----- healthz:
-{"code":200,"msg":"Health Checked","data":"Pod alive"}
