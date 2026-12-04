@@ -1,0 +1,112 @@
+/* 极简番茄钟 - 深色主题 */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #0f1115;
+  --fg: #e8eaed;
+  --muted: #6b7280;
+  --accent: #ff6b5e; /* 番茄红 */
+  --border: #262a33;
+}
+
+html, body { height: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  padding: 32px 24px;
+  text-align: center;
+}
+
+/* 今日完成数 */
+.stats {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 48px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.stats-count {
+  color: var(--accent);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* 倒计时大字 */
+.timer {
+  font-size: clamp(80px, 22vw, 160px);
+  font-weight: 200;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 2px;
+  line-height: 1;
+  transition: color .3s;
+}
+
+.timer.running { color: var(--fg); }
+.timer.paused { color: var(--muted); }
+.timer.done { color: var(--accent); }
+
+/* 状态提示 */
+.status {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 14px;
+  min-height: 20px;
+}
+
+/* 控制按钮 */
+.controls {
+  margin-top: 40px;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 12px 40px;
+  font-size: 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--fg);
+  cursor: pointer;
+  transition: all .2s;
+}
+
+.btn:hover { border-color: var(--muted); }
+
+.btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn-primary:hover { filter: brightness(1.1); }
+
+/* 进度条 */
+.progress {
+  margin-top: 48px;
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+  transition: width 1s linear;
+}

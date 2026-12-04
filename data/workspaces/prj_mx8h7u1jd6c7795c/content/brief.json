@@ -1,0 +1,21 @@
+{
+  "idea": "帮我做一个健身打卡应用，记录每次跑步的力量训练时长",
+  "charCount": 25,
+  "requirements": [
+    "健身打卡应用",
+    "记录每次跑步的力量训练时长"
+  ],
+  "constraints": [],
+  "implementation": "checkin",
+  "implementationLabel": "打卡记录",
+  "sourceHash": "ceea1f63a8e9",
+  "llm": {
+    "used": true,
+    "model": "auto",
+    "understoodKind": "checkin",
+    "title": "健身打卡记录",
+    "accent": "#f97316",
+    "summary": "将生成健身打卡应用，可记录跑步和力量训练的时长并查看打卡历史。"
+  },
+  "generatedAt": "2026-12-04T04:21:15.607Z"
+}

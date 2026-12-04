@@ -1,0 +1,54 @@
+:root{--ac:#f97316}
+/* 主题色来源：LLM auto */
+
+:root{--bg:#f7f8fb;--panel:#fff;--text:#172033;--muted:#6b7690;--line:#e3e8f0;--ac:#5b5bd6;--ok:#16a34a;--bad:#dc2626;--r:14px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.shell{max-width:1040px;margin:0 auto;padding:34px 20px 70px}
+.head{margin-bottom:22px}
+.head .kicker{display:inline-block;font:600 10px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.16em;color:var(--ac);text-transform:uppercase;background:#eef0ff;padding:5px 10px;border-radius:999px}
+.head h1{font-size:clamp(24px,4vw,38px);line-height:1.3;letter-spacing:-.025em;margin:14px 0 0}
+.head p{color:var(--muted);font-size:13px;line-height:1.7;margin:9px 0 0}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:16px;box-shadow:0 8px 28px rgba(15,23,42,.04)}
+.panel h2{font-size:14px;margin:0 0 14px}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:11px;color:var(--muted)}
+.form input,.form select,.form textarea,.search-input{width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 11px;background:#fff;color:var(--text);outline:none;font-size:13px}
+.form input:focus,.form select:focus,.form textarea:focus,.search-input:focus{border-color:var(--ac)}
+.form .full{grid-column:1/-1}
+.btn{border:0;border-radius:9px;background:var(--ac);color:#fff;padding:10px 14px;font-size:12.5px;font-weight:600}
+.btn:hover{background:#4b4bc0}
+.btn.ghost{background:#f1f3f9;color:var(--text)}
+.btn.ghost:hover{background:#e8ebf4}
+.btn.small{padding:6px 10px;font-size:11px}
+.btn.danger{background:#fee2e2;color:var(--bad)}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sp{flex:1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:15px}
+.stat b{display:block;font-size:25px;letter-spacing:-.03em}
+.stat span{font-size:11px;color:var(--muted)}
+.list{display:flex;flex-direction:column;gap:9px}
+.item{border:1px solid var(--line);border-radius:11px;padding:13px 14px;display:flex;gap:12px;align-items:flex-start;background:#fff}
+.item .grow{flex:1;min-width:0}
+.item h3{font-size:13.5px;margin:0 0 4px}
+.item p{font-size:11.5px;color:var(--muted);line-height:1.6;margin:0;white-space:pre-wrap;word-break:break-word}
+.item .meta{font:10px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted)}
+.empty{padding:26px 14px;text-align:center;color:var(--muted);font-size:12.5px;border:1px dashed var(--line);border-radius:11px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:7px}
+.day{border:1px solid var(--line);border-radius:10px;background:#fff;padding:9px 6px;text-align:center;font-size:10px;color:var(--muted)}
+.day b{display:block;font-size:12px;color:var(--text);margin-top:5px}
+.day.on{background:#eef0ff;border-color:#c9c9f7;color:var(--ac)}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 10px;font-size:11px;color:var(--muted)}
+.chip.on{border-color:var(--ac);background:var(--ac);color:#fff}
+.progress{height:7px;background:#edf0f6;border-radius:999px;overflow:hidden;margin-top:10px}
+.progress i{display:block;height:100%;background:var(--ac);width:0;transition:width .2s}
+.done h3{text-decoration:line-through;color:var(--muted)}
+.total{margin-top:12px;font-size:12px;color:var(--muted)}
+.total b{color:var(--text);font-size:16px}
+@media(max-width:640px){.form{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.week{grid-template-columns:repeat(4,1fr)}}
+
+/* source: 帮我做一个健身打卡应用，记录每次跑步的力量训练时长 */

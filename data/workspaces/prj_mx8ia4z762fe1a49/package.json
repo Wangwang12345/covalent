@@ -1,0 +1,7 @@
+{
+  "name": "25",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}

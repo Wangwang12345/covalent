@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>健身打卡记录</title>
+<meta name="description" content="帮我做一个健身打卡应用，记录每次跑步的力量训练时长">
+<meta name="nova:idea" content="帮我做一个健身打卡应用，记录每次跑步的力量训练时长">
+<meta name="nova:requirements" content="健身打卡应用 | 记录每次跑步的力量训练时长">
+<meta name="nova:implementation" content="checkin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2216%22%20fill%3D%22%235b5bd6%22%2F%3E%3Cpath%20d%3D%22M18%2044V20h6l16%2016V20h6v24h-6L24%2028v16z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+<main class="shell">
+  <header class="head"><span class="kicker">本次输入</span><h1>帮我做一个健身打卡应用，记录每次跑步的力量训练时长</h1><p>下面的功能代码由这次输入生成，可直接在浏览器中使用，数据保存在本地。</p></header>
+  
+  <section class="panel">
+    <h2>新增打卡</h2>
+    <form class="form" id="f">
+      <label>日期<input type="date" id="date" required></label>
+      <label>类型<select id="type"><option>跑步</option><option>力量训练</option><option>瑜伽</option><option>骑行</option><option>步行</option><option>其他</option></select></label>
+      <label>时长（分钟）<input type="number" id="min" min="1" max="1440" required></label>
+      <label>备注<input id="note" placeholder="今天完成了什么"></label>
+      <div class="full row"><button class="btn" type="submit">保存打卡</button><span class="sp"></span><button class="btn ghost" type="button" id="clear">清空全部</button></div>
+    </form>
+  </section>
+  <section class="stats">
+    <div class="stat"><b id="total">0</b><span>累计打卡</span></div>
+    <div class="stat"><b id="streak">0</b><span>连续天数</span></div>
+    <div class="stat"><b id="minutes">0</b><span>本周分钟</span></div>
+  </section>
+  <section class="panel"><h2>最近 7 天</h2><div class="week" id="week"></div></section>
+  <section class="panel"><h2>打卡记录</h2><div class="list" id="list"></div></section>
+</main>
+<script src="./assets/main.js" defer></script>
+</body>
+</html>

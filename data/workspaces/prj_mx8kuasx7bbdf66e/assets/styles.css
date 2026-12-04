@@ -1,0 +1,134 @@
+/* ===== 金色主题番茄钟 ===== */
+:root {
+  --bg: #1a1508;
+  --bg-soft: #241d0c;
+  --gold: #e6b84c;
+  --gold-bright: #ffd875;
+  --gold-dim: rgba(230, 184, 76, .25);
+  --text: #f5e9cf;
+  --text-dim: #a3946e;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 30%, var(--bg-soft), var(--bg) 70%);
+  color: var(--text);
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.app {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--gold);
+  letter-spacing: 4px;
+  margin-bottom: 32px;
+}
+
+/* 进度环 + 大字时间 */
+.timer-wrap {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  margin: 0 auto 36px;
+}
+
+.ring { width: 100%; height: 100%; transform: rotate(-90deg); }
+
+.ring-bg,
+.ring-fg {
+  fill: none;
+  stroke-width: 6;
+  cx: 100; cy: 100; r: 92;
+}
+
+.ring-bg { stroke: var(--gold-dim); }
+
+.ring-fg {
+  stroke: var(--gold);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s linear;
+}
+
+.time-display {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  font-weight: 200;
+  color: var(--gold-bright);
+  letter-spacing: 4px;
+  font-variant-numeric: tabular-nums;
+}
+
+.time-display.done { animation: pulse 1s ease-in-out infinite; }
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .5; }
+}
+
+/* 按钮 */
+.controls {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.btn {
+  padding: 12px 36px;
+  font-size: 16px;
+  border-radius: 999px;
+  border: 1px solid var(--gold);
+  background: transparent;
+  color: var(--gold);
+  cursor: pointer;
+  letter-spacing: 2px;
+  transition: all .2s;
+}
+
+.btn:hover { background: var(--gold-dim); }
+
+.btn-primary {
+  background: var(--gold);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.btn-primary:hover { background: var(--gold-bright); }
+
+/* 统计 */
+.stats {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 10px;
+  color: var(--text-dim);
+  font-size: 14px;
+}
+
+.stats-count {
+  font-size: 40px;
+  font-weight: 300;
+  color: var(--gold-bright);
+}
+
+/* 响应式 */
+@media (max-width: 400px) {
+  .timer-wrap { width: 230px; height: 230px; }
+  .time-display { font-size: 52px; }
+}

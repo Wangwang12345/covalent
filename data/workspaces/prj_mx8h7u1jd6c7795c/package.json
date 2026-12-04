@@ -1,0 +1,7 @@
+{
+  "name": "brief-4c71727a",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}

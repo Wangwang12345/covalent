@@ -1,0 +1,6 @@
+{
+  "steps": [],
+  "errors": [
+    "page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at https://nova-covalent-chat.app.workbuddy.host/?sharecode=4U6747RZCZ\nCall log:\n\u001b[2m  - navigating to \"https://nova-covalent-chat.app.workbuddy.host/?sharecode=4U6747RZCZ\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at D:\\softs\\WorkBuddydata\\2026-12-03-22-07-33\\nova-chat\\scripts\\probe-llm.js:20:16"
+  ]
+}

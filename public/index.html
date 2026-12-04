@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Covalent — 需求对话工作台</title>
+<meta name="description" content="像聊天一样输入需求，获得真实生成的文件。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%235b5bd6'/%3E%3Cpath d='M18 44V20h6l16 16V20h6v24h-6L24 28v16z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/css/app.css">
+<script>
+(function () {
+  var m = location.search.match(/[?&]sharecode=([^&]+)/);
+  if (!m) return;
+  var q = '?sharecode=' + encodeURIComponent(m[1]);
+  try { sessionStorage.setItem('nova_sc', m[1]); } catch (e) {}
+  document.write('<link rel="stylesheet" href="/css/app.css' + q + '">');
+})();
+</script>
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-head">
+      <a class="brand" href="/">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 17V7h2.2l7.6 7.6V7H18v10h-2.2L8.2 9.4V17H6z"/></svg></span>
+        <span>Covalent</span>
+      </a>
+      <button class="icon-btn side-close" id="sideClose" aria-label="关闭侧栏">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <button class="new-chat" id="newChat">
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+      <span>新对话</span>
+    </button>
+    <label class="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>
+      <input id="searchInput" placeholder="搜索对话" autocomplete="off">
+    </label>
+    <div class="side-section">
+      <span>对话记录</span>
+      <button class="icon-btn tiny" id="refreshBtn" title="刷新">
+        <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 10-2.3 5.7M20 5v6h-6"/></svg>
+      </button>
+    </div>
+    <div class="conv-list" id="convList"></div>
+    <div class="side-foot">
+      <div class="avatar">本</div>
+      <div><b>本地用户</b><span>无需注册 · 数据持久化</span></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu" id="menuBtn" aria-label="打开侧栏">
+        <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="app-title">
+        <span class="app-icon"><svg viewBox="0 0 24 24"><path d="M6 17V7h2.2l7.6 7.6V7H18v10h-2.2L8.2 9.4V17H6z"/></svg></span>
+        <div><b>需求对话工作台</b><span>输入需求，生成真实文件</span></div>
+      </div>
+      <div class="top-actions" id="topActions"></div>
+    </header>
+
+    <section class="thread" id="thread">
+      <div class="thread-inner" id="threadInner"></div>
+    </section>
+
+    <footer class="composer-wrap">
+      <div class="composer" id="composer">
+        <textarea id="input" rows="1" placeholder="描述你想做的事，例如：做一个个人博客首页，带文章列表和分类" aria-label="输入需求"></textarea>
+        <div class="composer-bar">
+          <span id="hint">Enter 发送 · Shift + Enter 换行</span>
+          <button class="send" id="sendBtn" aria-label="发送">
+            <svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </main>
+</div>
+
+<div class="drawer-mask" id="drawerMask"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <b id="drawerTitle">预览站点</b>
+    <button class="icon-btn" id="drawerClose" aria-label="关闭">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+<div class="toasts" id="toasts"></div>
+
+<script>
+(function () {
+  var m = location.search.match(/[?&]sharecode=([^&]+)/);
+  var q = m ? '?sharecode=' + encodeURIComponent(m[1]) : '';
+  document.write('<script src="/vendor/workbuddy-cloud-sdk.js' + q + '"><\/script>');
+  document.write('<script src="/js/cloud-config.js' + q + '"><\/script>');
+  document.write('<script src="/js/app.js' + q + '"><\/script>');
+})();
+</script>
+</body>
+</html>

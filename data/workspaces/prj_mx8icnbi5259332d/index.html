@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!-- nova:generated-by auto | idea: 做一个极简番茄钟：25分钟倒计时，开始/暂停/重置，记录今天完成几个，深色背景大字显示 -->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>极简番茄钟</title>
+<link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+<main class="app">
+  <header class="top">
+    <h1>番茄钟</h1>
+    <span class="date" id="date"></span>
+  </header>
+
+  <section class="timer">
+    <div class="time" id="time">25:00</div>
+    <div class="status" id="status">专注中，等你开始</div>
+  </section>
+
+  <section class="controls">
+    <button id="startBtn" class="btn primary">开始</button>
+    <button id="resetBtn" class="btn">重置</button>
+  </section>
+
+  <section class="stats">
+    <div class="count"><span id="done">0</span> 个</div>
+    <div class="label">今日完成番茄</div>
+    <button id="clearBtn" class="link">清空记录</button>
+  </section>
+</main>
+<script src="./assets/main.js"></script>
+</body>
+</html>

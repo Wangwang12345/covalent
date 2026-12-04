@@ -1,0 +1,13 @@
+{
+  "name": "nova-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dify 风格需求对话工作台：输入需求，生成真实文件",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

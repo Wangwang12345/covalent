@@ -1,0 +1,132 @@
+/* 金色主题深色番茄钟样式 */
+:root {
+  --bg: #141008;
+  --bg-panel: #1e1810;
+  --gold: #e8b93e;
+  --gold-soft: #c99b2e;
+  --gold-dim: rgba(232, 185, 62, 0.25);
+  --text: #f5ecd8;
+  --text-dim: #9c8c6a;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 30%, #241c0e, var(--bg) 70%);
+  color: var(--text);
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 560px;
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.app-header { text-align: center; margin-bottom: 48px; }
+.app-header h1 {
+  font-size: 22px;
+  letter-spacing: 6px;
+  color: var(--gold);
+  font-weight: 500;
+}
+.app-header .sub {
+  margin-top: 10px;
+  font-size: 13px;
+  color: var(--text-dim);
+  letter-spacing: 3px;
+}
+
+/* 大字倒计时 */
+.time-display {
+  font-size: clamp(72px, 18vw, 120px);
+  font-weight: 200;
+  color: var(--gold);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 40px var(--gold-dim);
+  line-height: 1;
+}
+.time-display.running { animation: breathe 4s ease-in-out infinite; }
+
+@keyframes breathe {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.75; }
+}
+
+/* 控制按钮 */
+.controls {
+  margin-top: 48px;
+  display: flex;
+  gap: 16px;
+}
+
+.btn {
+  padding: 14px 36px;
+  border: 1px solid var(--gold-soft);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--gold);
+  font-size: 16px;
+  letter-spacing: 4px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.btn:hover { background: var(--gold-dim); }
+
+.btn.primary {
+  background: linear-gradient(135deg, var(--gold), var(--gold-soft));
+  color: #1a1408;
+  border: none;
+  font-weight: 600;
+}
+.btn.primary:hover { filter: brightness(1.1); }
+
+/* 今日统计 */
+.stats {
+  margin-top: 64px;
+  padding: 18px 32px;
+  background: var(--bg-panel);
+  border: 1px solid rgba(232, 185, 62, 0.15);
+  border-radius: 16px;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.stats .label { color: var(--text-dim); font-size: 14px; }
+.stats .count {
+  font-size: 32px;
+  color: var(--gold);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.stats .unit { color: var(--text-dim); font-size: 14px; }
+
+/* 提示气泡 */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 48px;
+  transform: translate(-50%, 20px);
+  background: var(--bg-panel);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-size: 15px;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.35s ease;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+@media (max-width: 480px) {
+  .app { padding: 32px 16px; }
+  .stats { margin-top: 48px; }
+}

@@ -1,0 +1,29 @@
+{
+  "idea": "做一个极简番茄钟：25分钟倒计时，开始/暂停/重置，记录今天完成几个，深色背景大字显示",
+  "charCount": 43,
+  "requirements": [
+    "极简番茄钟：25分钟倒计时",
+    "开始/暂停/重置",
+    "记录今天完成几个",
+    "深色背景大字显示"
+  ],
+  "constraints": [],
+  "implementation": "generated",
+  "implementationLabel": "模型生成",
+  "generated": true,
+  "sourceHash": "b167d2d750ba",
+  "codegen": {
+    "used": true,
+    "model": "auto",
+    "description": "金色主题极简番茄钟：25分钟倒计时、开始/暂停/重置、今日完成次数统计并本地持久化，大字居中显示",
+    "files": [
+      "index.html",
+      "assets/styles.css",
+      "assets/main.js"
+    ]
+  },
+  "llm": {
+    "used": false
+  },
+  "generatedAt": "2026-12-04T06:03:12.970Z"
+}
